@@ -2,13 +2,13 @@
 
 Building lightweight tools around **local LLMs**, **desktop apps**, and **systems programming**.
 
-### 💡 Focus Areas
+### Focus Areas
 
 - **Local LLMs** — Tooling, inference wrappers, and practical workflows for running models locally.
 - **Desktop Apps** — Fast, low-overhead native desktop utilities.
 - **Systems & Graphics** — Backend services, low-level programming, and graphics experiments.
 
-### 🛠 Tech Stack
+### Tech Stack
 
 ![Go](https://img.shields.io/badge/Go-18181B?style=flat-square&logo=go&logoColor=white)
 ![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-18181B?style=flat-square&logo=dotnet&logoColor=white)
@@ -17,7 +17,7 @@ Building lightweight tools around **local LLMs**, **desktop apps**, and **system
 ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white)
 
-### 📫 Connect
+### Connect
 
 Feel free to open an issue or start a discussion on any of my repositories!
 
