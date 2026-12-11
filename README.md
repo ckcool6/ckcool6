@@ -11,10 +11,12 @@ Building lightweight tools around **local LLMs**, **desktop apps**, and **system
 ### Tech Stack
 
 ![Go](https://img.shields.io/badge/Go-18181B?style=flat-square&logo=go&logoColor=white)
-![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-18181B?style=flat-square&logo=dotnet&logoColor=white)
-![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white)
+![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=white)
+![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-18181B?style=flat-square&logo=dotnet&logoColor=white)
+
+
 
 ### Connect
 
